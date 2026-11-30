@@ -10,15 +10,29 @@ import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 	<head>
 		<BaseHead title={`O mnie | ${SITE_TITLE}`} description={SITE_DESCRIPTION} />
 		<style>
-			main { width: 720px; }
-			.pusto { color: rgb(var(--gray)); font-style: italic; }
+			main { width: 720px; max-width: calc(100% - 2em); margin: auto; padding: 1em; }
+			.prose p { margin: 0 0 1em 0; line-height: 1.6; }
+			.prose .zapowiedz { margin-top: 2em; font-style: italic; color: rgb(var(--gray)); }
 		</style>
 	</head>
 	<body>
 		<Header />
 		<main>
 			<h1>O mnie</h1>
-			<p class="pusto">Tutaj kiedyś się rozpiszę.</p>
+			<div class="prose">
+				<p>
+					Urodziłem się w lutym 2008. Pochodzę z Mińska Mazowieckiego, gdzie się urodziłem i chodziłem do przedszkola, ale w wieku 3–4 lat przeprowadziłem się na wieś, gdzie zacząłem chodzić do zerówki. Nie pamiętam zbytnio nic z pierwszych trzech klas podstawówki poza konkursem ortograficznym, który obudził we mnie nienawiść do słowa „gżegżółka”, ale nie będę się o tym rozpisywał, bo wyszłoby za długo; jeśli was to ciekawi, możecie po prostu zapytać :p
+				</p>
+				<p>
+					Klasa 4 nie minęła jakoś specjalnie ciekawie, ale odkryty został we mnie pewien talent — okazało się, że jestem bardzo, ale to BARDZO dobry z matematyki. Wygrałem Gminny Konkurs Matematyczny i zająłem 2. miejsce w Powiatowym Konkursie Wiedzy o Finansach. W 5. klasie kontynuowałem pokaz siły, wygrywając w swojej klasie szkolny konkurs Mistrzów Rachowania, a potem przyszedł Covid, który okazał się zmianą życia na kompletnie inną drogę, bo wkręciłem się w turnieje Deluxe Ski Jump 4 oraz speedrunowanie — jedno i drugie z „dużymi” sukcesami. W 6. klasie nie zrobiłem nic specjalnego; bardziej specjalne było to, co działo się po cichu — zacząłem jeszcze bardziej interesować się informatyką i komputerami, co strąciło moje życie z trajektorii pójścia na MatFiz w kierunku TechInf. W 7. klasie napisałem opowiadanie, o którym nie mogę mówić ze względu na grożącą mi śmierć. Za opowiadanie otrzymałem 1. miejsce na etapie szkolnym oraz wyróżnienie na etapie wojewódzkim, mimo że nie spełniało wymagań konkursowych, które były cholernie głupie (o to też możecie mnie zapytać). 8. klasa minęła w sumie w stresie przed egzaminem, ale najpierw w pierwszym semestrze trafiłem na konkurs kuratoryjny z matematyki, w którym zająłem 230. miejsce w rejonie, po tym jak jako jedyny ze szkoły się na niego zakwalifikowałem. Oprócz tego wygrałem też szkolny turniej w szachy (którego byłem pomysłodawcą). Przez cały rok nie przebiłem 50% z próbnych egzaminów z polskiego, a z angielskiego i matematyki miesiąc w miesiąc pisałem na 100%. Koniec końców z matematyki padło 100%, 98% z angielskiego i 87% z polskiego (chwała prostocie wielkiej Balladyny).
+				</p>
+				<p class="zapowiedz">
+					Ciąg dalszy (okres szkoły średniej) nastąpi — drugi tytuł.
+				</p>
+				<p>
+					W międzyczasie zachęcam do podrzucania mi na pv na Discordzie kategorii, o których mógłbym napisać o sobie kilka ciekawostek (np. muzyka, gry, sport) — tak żebym ja mógł napisać coś o sobie dla was, bez potrzeby robienia zbędnego opowiadania.
+				</p>
+			</div>
 		</main>
 		<Footer />
 	</body>
