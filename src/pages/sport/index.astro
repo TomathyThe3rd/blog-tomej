@@ -16,7 +16,7 @@ const posts = (await getCollection('sport')).sort(
 	<head>
 		<BaseHead title={`Sport | ${SITE_TITLE}`} description={SITE_DESCRIPTION} />
 		<style>
-			main { width: 960px; }
+			main { width: 960px; max-width: calc(100% - 2em); margin: auto; padding: 1em; }
 			ul { list-style: none; padding: 0; }
 			ul li { margin-bottom: 2rem; }
 			.title { margin: 0; }
@@ -25,12 +25,61 @@ const posts = (await getCollection('sport')).sort(
 			a { text-decoration: none; }
 			a:hover .title { color: rgb(var(--accent)); }
 			.pusto { color: rgb(var(--gray)); font-style: italic; }
+
+			.czasyd { margin-bottom: 3rem; }
+			.czasyd h2 { margin-bottom: 0.5em; }
+			.czasyd h3 { margin: 1.5em 0 0.5em; }
+			.czasyd table { width: 100%; border-collapse: collapse; }
+			.czasyd th, .czasyd td {
+				padding: 0.4em 0.6em;
+				text-align: left;
+				border-bottom: 1px solid rgb(var(--border));
+			}
+			.czasyd th { color: rgb(var(--gray)); font-weight: normal; font-size: 0.875rem; }
+			.czasyd td:last-child, .czasyd th:last-child { text-align: right; }
 		</style>
 	</head>
 	<body>
 		<Header />
 		<main>
 			<h1>Sport</h1>
+
+			<section class="czasy">
+				<h2>Moje czasy</h2>
+
+				<h3>Bieganie</h3>
+				<table>
+					<thead>
+						<tr>
+							<th>Dystans</th>
+							<th>Czas</th>
+							<th>Data</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr><td>400m</td><td>1:09</td><td>24.09.2025</td></tr>
+						<tr><td>1000m</td><td>4:25</td><td>04.08.2025</td></tr>
+						<tr><td>1600m</td><td>7:38</td><td>23.07.2025</td></tr>
+						<tr><td>3200m</td><td>17:17</td><td>11.09.2025</td></tr>
+						<tr><td>5000m</td><td>28:44</td><td>04.09.2025</td></tr>
+					</tbody>
+				</table>
+
+				<h3>Chodzenie</h3>
+				<table>
+					<thead>
+						<tr>
+							<th>Dystans</th>
+							<th>Czas</th>
+							<th>Data</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr><td>10km</td><td>1:13:40</td><td>03.09.2025</td></tr>
+					</tbody>
+				</table>
+			</section>
+
 			{posts.length === 0 ? (
 				<p class="pusto">Posty nadchodzą. Zajrzyj tu wkrótce.</p>
 			) : (
