@@ -26,17 +26,23 @@ const posts = (await getCollection('sport')).sort(
 			a:hover .title { color: rgb(var(--accent)); }
 			.pusto { color: rgb(var(--gray)); font-style: italic; }
 
-			.czasyd { margin-bottom: 3rem; }
-			.czasyd h2 { margin-bottom: 0.5em; }
-			.czasyd h3 { margin: 1.5em 0 0.5em; }
-			.czasyd table { width: 100%; border-collapse: collapse; }
-			.czasyd th, .czasyd td {
-				padding: 0.4em 0.6em;
-				text-align: left;
+						.czasy { margin-bottom: 3rem; }
+			.czasy h2 { margin-bottom: 0.5em; }
+			.czasy h3 { margin: 1.2em 0 0.4em; }
+			.czasy table { width: 100%; border-collapse: collapse; }
+			.czasy th, .czasy td {
+				padding: 0.25em 0.5em;
 				border-bottom: 1px solid rgb(var(--border));
 			}
-			.czasyd th { color: rgb(var(--gray)); font-weight: normal; font-size: 0.875rem; }
-			.czasyd td:last-child, .czasyd th:last-child { text-align: right; }
+			.czasy th {
+				text-align: center;
+				color: rgb(var(--gray));
+				font-weight: normal;
+				font-size: 0.875rem;
+			}
+			.czasy td:nth-child(1) { text-align: left; }
+			.czasy td:nth-child(2) { text-align: center; }
+			.czasy td:nth-child(3) { text-align: right; }
 		</style>
 	</head>
 	<body>
