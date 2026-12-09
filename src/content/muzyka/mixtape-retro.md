@@ -5,7 +5,7 @@ pubDate: 2026-12-08T22:31:00
 wykonawca: Dj Tomejus
 album: ''
 rok: 2026
-ocena: null
+ocena: 1
 gatunek: MIXTAPE
 ---
 
